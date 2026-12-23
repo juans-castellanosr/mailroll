@@ -78,7 +78,7 @@ jobs:
       - run: pnpm install --frozen-lockfile --ignore-scripts
       - run: pnpm run build
       - id: pack
-        uses: changesets/action/pack@ae32849d5ba541f9ae29e40e22a623bc13562f51
+        uses: changesets/action/pack@8e7ff653316c02f4d48119ea3c54515d9625d65a
         with:
           publish-plan-artifact-id: ${{ needs.select-mode.outputs.publish-plan-artifact-id }}
       - run: pnpm run test:browser
